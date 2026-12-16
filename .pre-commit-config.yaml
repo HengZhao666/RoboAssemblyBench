@@ -6,20 +6,25 @@ repos:
     rev: 4.0.1
     hooks:
       - id: flake8
+        # Verified snapshot bytes. Keep the portable launchers under normal lint and formatting.
+        exclude: &beam_snapshot '^artifacts/beam_v270/reference/'
   - repo: https://github.com/PyCQA/isort
     rev: 5.11.5
     hooks:
       - id: isort
+        exclude: *beam_snapshot
   - repo: https://github.com/psf/black
     rev: 22.10.0
     hooks:
       - id: black
+        exclude: *beam_snapshot
   - repo: https://github.com/codespell-project/codespell
     rev: v2.2.1
     hooks:
       - id: codespell
         exclude: |
             (?x)(
+                ^artifacts/beam_v270/(reference/|manifest\.json$)|
                 ^toolkits/grscenes_scripts/README.md|
                 ^toolkits/indoor_scenes_generation/infinigen/infinigen_examples/constraints
             )
@@ -36,7 +41,7 @@ repos:
         exclude: '^(.*/lcmtypes/.*)'
       - id: requirements-txt-fixer
       - id: double-quote-string-fixer
-        exclude: '^(.*/lcmtypes/.*)'
+        exclude: '^(.*/lcmtypes/.*|artifacts/beam_v270/reference/)'
       - id: check-merge-conflict
       - id: fix-encoding-pragma
         args: ["--remove"]
