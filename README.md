@@ -1,6 +1,9 @@
 # RoboAssemblyBench：双 UR5e 数据生成、训练与仿真评测
 
-> **复现纯物理装配（Beam v239 / Stool P09）：** 先读 [PHYSICAL_ASSEMBLY_HANDOFF.md](PHYSICAL_ASSEMBLY_HANDOFF.md)；用 `python3 roboassemblybench/scripts/prepare_physical_reference.py beam|stool` 重建验证通过时运行的源码树并核对 SHA。
+> **[Beam 五件纯物理装配 · 中文复现指南（v270）](docs/beam_physical/V270.md)**
+> 取件区和装配目标分别在 60 × 60 mm 区域内平移。修复组 5/5，冻结版本后五个新布局首跑 5/5。[查看成功种子与实际偏移量](docs/beam_physical/V270.md#seeds)。环境就绪后，运行 `bash roboassemblybench/scripts/run_beam_v270.sh run 274231939`。
+
+> [纯物理装配版本索引](PHYSICAL_ASSEMBLY_HANDOFF.md) 也保留了 Beam v239 与 Stool P09 的原复现流程。
 
 > **运行修复后的 Stool 辅助版：** 使用 [Stool 修复总入口](STOOL_REPAIR_README.md)、[仿真说明](docs/stool_assisted/RUN.md)及 `bash roboassemblybench/scripts/run_stool_assisted.sh`；[完整结果与三路录像](docs/stool_assisted/RESULTS.md)。通用 `stool_circular` staged 命令不会自动选择该修复版本。
 

@@ -1,6 +1,6 @@
 # Beam 纯物理装配 · 复现说明（v239）
 
-总入口见 [PHYSICAL_ASSEMBLY_HANDOFF.md](../../PHYSICAL_ASSEMBLY_HANDOFF.md)。
+本页保留 v239 单布局复现流程。需要随机初始化与十个已验证布局时，请使用 [Beam v270 中文复现指南](V270.md)。其他版本见 [纯物理装配索引](../../PHYSICAL_ASSEMBLY_HANDOFF.md)。
 
 ## 1. 要复现的结果
 
